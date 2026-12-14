@@ -89,6 +89,7 @@ The database auto-initializes on first run via `init_db()` in `preferences.py`.
 ## Import Convention
 
 All internal imports use absolute package paths:
+
 ```python
 from ctk_themio.model.ctk_theme_builder import log_call
 from ctk_themio.view.control_panel import ControlPanel
@@ -98,6 +99,7 @@ from ctk_themio.utils.cbtk_kit import shade_hex_colour
 ## Theme Data Format
 
 Themes are JSON files mirroring CustomTkinter widget properties:
+
 - Color values: `[light_mode, dark_mode]` pairs or single values
 - Properties: **color** (fg_color, bg_color, hover_color...) and **geometry** (border_width, corner_radius...)
 - View schemas (`assets/views/Basic.json`, `Categorised.json`) define widget-to-property mappings
@@ -105,15 +107,15 @@ Themes are JSON files mirroring CustomTkinter widget properties:
 
 ## Key Assets
 
-| Path (relative to `src/ctk_themio/`) | Purpose |
-|---------------------------------------|---------|
-| `assets/themes/` | 14 built-in theme JSON files |
-| `assets/etc/theme_skeleton.json` | Template for new themes |
-| `assets/etc/geometry_parameters.json` | Default geometry values |
-| `assets/views/Basic.json` | Widget-to-property mapping schema |
-| `assets/config/repo_updates.json` | Database migration definitions |
-| `assets/images/` | App icons and UI graphics |
-| `demo/data/` | Demo images and video |
+| Path (relative to `src/ctk_themio/`)  | Purpose                           |
+| ------------------------------------- | --------------------------------- |
+| `assets/themes/`                      | 14 built-in theme JSON files      |
+| `assets/etc/theme_skeleton.json`      | Template for new themes           |
+| `assets/etc/geometry_parameters.json` | Default geometry values           |
+| `assets/views/Basic.json`             | Widget-to-property mapping schema |
+| `assets/config/repo_updates.json`     | Database migration definitions    |
+| `assets/images/`                      | App icons and UI graphics         |
+| `demo/data/`                          | Demo images and video             |
 
 ## Known CTk Workarounds
 

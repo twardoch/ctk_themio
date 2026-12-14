@@ -22,6 +22,6 @@
 ## Remaining
 
 - [ ] Add comprehensive type hints and docstrings across the codebase (headless modules done; `view/` still untyped)
-- [ ] Investigate CustomTkinter 5.2.2 compatibility issues with Python 3.13 (TclError in widget _draw callbacks)
+- [ ] Investigate CustomTkinter 5.2.2 compatibility issues with Python 3.13 (TclError in widget \_draw callbacks)
 - [ ] Refactor large modules (control_panel.py ~2575 lines, ctk_theme_preview.py ~1300 lines)
 - [ ] Consider splitting the demo app.py (2000+ lines) into tab modules

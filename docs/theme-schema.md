@@ -36,16 +36,16 @@ A property value of `"transparent"` is legal for foreground colours and renders 
 
 A complete theme carries an entry for each widget CustomTkinter can style:
 
-| Group | Keys |
-|-------|------|
-| Windows | `CTk`, `CTkToplevel` |
-| Containers | `CTkFrame`, `CTkScrollableFrame` |
-| Buttons | `CTkButton`, `CTkSegmentedButton` |
-| Inputs | `CTkEntry`, `CTkTextbox`, `CTkComboBox`, `CTkOptionMenu` |
-| Toggles | `CTkCheckBox`, `CTkRadioButton`, `CTkSwitch` |
-| Ranges | `CTkSlider`, `CTkProgressBar` |
-| Chrome | `CTkScrollbar`, `DropdownMenu`, `CTkLabel` |
-| Typography | `CTkFont` |
+| Group      | Keys                                                     |
+| ---------- | -------------------------------------------------------- |
+| Windows    | `CTk`, `CTkToplevel`                                     |
+| Containers | `CTkFrame`, `CTkScrollableFrame`                         |
+| Buttons    | `CTkButton`, `CTkSegmentedButton`                        |
+| Inputs     | `CTkEntry`, `CTkTextbox`, `CTkComboBox`, `CTkOptionMenu` |
+| Toggles    | `CTkCheckBox`, `CTkRadioButton`, `CTkSwitch`             |
+| Ranges     | `CTkSlider`, `CTkProgressBar`                            |
+| Chrome     | `CTkScrollbar`, `DropdownMenu`, `CTkLabel`               |
+| Typography | `CTkFont`                                                |
 
 Widget names are case-sensitive and match CustomTkinter exactly — `CTkCheckBox` and `CTkRadioButton` carry a capital second word. (The bundled v4→v5 migrator, `utils/ctk_theme_migrate.py`, honours this; an older casing bug that crashed conversion is fixed.)
 
